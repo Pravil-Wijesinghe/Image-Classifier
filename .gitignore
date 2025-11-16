@@ -1,2 +1,3 @@
 ml-classifier/venv/
 ml-classifier/cats_vs_dogs/
+ml-classifier/cats_vs_dogs_classifier.h5
